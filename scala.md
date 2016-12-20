@@ -1,3 +1,9 @@
+动态规划法 DP
+搜一下 http://www.panduoduo.net/， 看看别人都是怎么讲的。自己学习一下。
+
+关于排序算法的java 实现
+1. http://www.cnblogs.com/MOBIN/tag/%E7%AE%97%E6%B3%95/
+
 Play framework
 
 1. 搜索一下  play framework的视频看看  （google, baidu yun）
